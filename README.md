@@ -1,79 +1,21 @@
-<<<<<<< HEAD
-# VNP-WEB
-=======
-# Nuxt Minimal Starter
+# VNP-WEB : version vitrine initiale (archive)
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+> ⚠️ **Dépôt archivé.** Le projet continue dans **[Walid1506/VNP-WEB](https://github.com/Walid1506/VNP-WEB)**.
 
-## Setup
+Ce dépôt est un instantané, daté du 26 mars 2026, de la branche `vitrine` du site VNP-WEB : la version qui stockait encore les données dans une base **SQLite** locale (`better-sqlite3`).
 
-Make sure to install dependencies:
+Ensuite, dans le dépôt principal, le projet a :
 
-```bash
-# npm
-npm install
+- migré la persistance vers **Supabase**, pour le déploiement sur Vercel (le système de fichiers y est éphémère) ;
+- sécurisé les routes serveur (validation, échappement HTML) ;
+- corrigé la navigation multilingue et documenté l'installation.
 
-# pnpm
-pnpm install
+Je le garde pour l'historique de cette étape de migration. Pour lire le code et l'installer, voir [VNP-WEB](https://github.com/Walid1506/VNP-WEB#readme).
 
-# yarn
-yarn install
+## Stack de cette version
 
-# bun
-bun install
-```
+Nuxt 4, Vue 3, @nuxtjs/i18n (FR / EN / NL), Tailwind CSS, Nodemailer, Brevo, **better-sqlite3**.
 
-## Development Server
+## Auteur
 
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
->>>>>>> vitrine
+Walid ALI ([@Walid1506](https://github.com/Walid1506))
